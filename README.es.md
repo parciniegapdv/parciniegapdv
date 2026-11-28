@@ -16,6 +16,7 @@ En más de 13 años he construido desde cero sistemas de logística, e-commerce,
 La mayor parte de mi código profesional vive en repositorios privados de clientes, así que esta página muestra cómo trabajo y lo que he construido.
 
 **CV (PDF):** [Español](assets/cv/Pablo-Arciniega-CV-ES.pdf) | [English](assets/cv/Pablo-Arciniega-CV-EN.pdf)<br>
+**Web:** [parciniegapdv.github.io](https://parciniegapdv.github.io)<br>
 **LinkedIn:** [linkedin.com/in/parciniega](https://www.linkedin.com/in/parciniega)
 
 ## Cómo trabajo

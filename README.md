@@ -16,6 +16,7 @@ For 13+ years I've built logistics, e-commerce, insurance and financial-services
 Most of my professional code lives in private client repositories, so this page shows how I work and what I've built.
 
 **CV (PDF):** [English](assets/cv/Pablo-Arciniega-CV-EN.pdf) | [Español](assets/cv/Pablo-Arciniega-CV-ES.pdf)<br>
+**Website:** [parciniegapdv.github.io](https://parciniegapdv.github.io)<br>
 **LinkedIn:** [linkedin.com/in/parciniega](https://www.linkedin.com/in/parciniega)
 
 ## How I work
